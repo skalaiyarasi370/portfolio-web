@@ -1,0 +1,162 @@
+    * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial;
+}
+body{
+  background-color: lightblue;
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 20px;
+  background: #333;
+  color: white;
+}
+.contact{
+  background-color: lightblue;
+}
+h1{
+  padding: 10px;
+}
+h2,h4{
+  padding: 10px;
+}
+p{
+  line-height: 30px;
+}.ten{
+  color: lightcoral;
+  text-align: center;
+}
+.menu a {
+  margin: 0 10px;
+  padding-right: 100px;
+  color: white;
+  text-decoration: none;
+}
+
+.menu-btn {
+  display: none;
+  cursor: pointer;
+}
+
+.home {
+  text-align: center;
+  padding: 60px;
+}
+.about-container {
+  display: flex;
+  align-items: center;
+  padding: 40px;
+  gap: 20px;
+}
+
+.about-img img {
+  width: 250px;
+  border-radius: 10px;
+}
+
+.gallery-section {
+  padding: 40px;
+  text-align: center;
+}
+
+.buttons button {
+  padding: 10px;
+  margin: 5px;
+  border: none;
+  background: #333;
+  color: white;
+  cursor: pointer;
+}
+.container {
+    padding: 20px;
+}
+
+.buttons {
+    margin-bottom: 20px;
+}
+
+button {
+    padding: 10px 15px;
+    margin: 5px;
+    border: none;
+    background: #333;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #555;
+}
+
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.image img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+@media (max-width: 768px) {
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+}
+
+.contact {
+  text-align: center;
+  padding: 40px;
+  background: #f4f4f4;
+}
+@media (max-width: 768px) {
+
+  .about-container {
+    flex-direction: column;
+  }
+
+  .gallery {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .menu {
+    display: none;
+    flex-direction: column;
+    background: #333;
+    position: absolute;
+    top: 60px;
+    right: 0;
+    width: 150px;
+  }
+
+  .menu a {
+    padding: 10px;
+    display: block;
+  }
+
+  .menu-btn {
+    display: block;
+  }
+
+  .menu.active {
+    display: flex;
+  }
+}
+
+@media (max-width: 480px) {
+  .gallery {
+    grid-template-columns: 1fr;
+  }
+}
